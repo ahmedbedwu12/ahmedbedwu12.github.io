@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
@@ -24,11 +25,11 @@
     --amber-dim:#5c4718;
     --red:#e8617a;
   }
-
+ 
   *{margin:0;padding:0;box-sizing:border-box;}
-
+ 
   html{scroll-behavior:smooth;}
-
+ 
   body{
     background:var(--bg);
     color:var(--text);
@@ -36,13 +37,13 @@
     line-height:1.6;
     overflow-x:hidden;
   }
-
+ 
   .mono{font-family:'JetBrains Mono',monospace;}
-
+ 
   ::selection{background:var(--green);color:#08110c;}
-
+ 
   a{color:inherit;text-decoration:none;}
-
+ 
   /* background grid texture */
   .grid-bg{
     position:fixed;inset:0;z-index:0;pointer-events:none;
@@ -54,7 +55,7 @@
     mask-image:radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
     opacity:.5;
   }
-
+ 
   /* ===== TICKER ===== */
   .ticker-wrap{
     position:sticky;top:0;z-index:100;
@@ -92,7 +93,7 @@
   .ticker-item b{color:var(--text);font-weight:600;}
   .up{color:var(--green);}
   .amber-txt{color:var(--amber);}
-
+ 
   /* ===== NAV ===== */
   header.nav{
     position:relative;z-index:10;
@@ -116,7 +117,7 @@
     transition:transform .15s ease, box-shadow .15s ease;
   }
   .nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 20px -6px rgba(55,214,140,.5);}
-
+ 
   /* ===== HERO ===== */
   .hero{
     position:relative;z-index:2;
@@ -171,7 +172,7 @@
     transition:border-color .15s ease, color .15s ease;
   }
   .btn-ghost:hover{border-color:var(--muted);color:var(--text);}
-
+ 
   .hero-frame{
     margin-top:64px;
     display:grid;
@@ -202,7 +203,7 @@
   .hero-frame-info .name{font-size:20px;font-weight:800;margin-bottom:4px;}
   .hero-frame-info .role{color:var(--green);font-size:13.5px;font-weight:600;margin-bottom:14px;}
   .hero-frame-info .loc{color:var(--muted);font-size:13px;font-family:'JetBrains Mono',monospace;}
-
+ 
   /* ===== SECTION LABEL ===== */
   .section{
     position:relative;z-index:2;
@@ -223,7 +224,7 @@
     font-weight:800;
   }
   .sec-title .g{color:var(--green);}
-
+ 
   /* ===== STATS STRIP ===== */
   .stats-grid{
     display:grid;
@@ -251,7 +252,7 @@
   .stat-card .delta{
     margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green);direction:ltr;display:inline-block;
   }
-
+ 
   /* ===== SERVICES ===== */
   .services-grid{
     display:grid;
@@ -279,7 +280,7 @@
   }
   .svc-card h3{font-size:17px;font-weight:800;margin-bottom:10px;}
   .svc-card p{font-size:13.5px;color:var(--muted);line-height:1.75;}
-
+ 
   /* ===== CASE STUDY ===== */
   .case-header{
     display:flex;justify-content:space-between;align-items:flex-start;
@@ -296,7 +297,7 @@
     border:1px solid var(--border);color:var(--muted);
     padding:6px 12px;border-radius:20px;
   }
-
+ 
   .platform-block{margin-bottom:56px;}
   .platform-block:last-child{margin-bottom:0;}
   .platform-head{
@@ -304,7 +305,7 @@
   }
   .platform-dot{width:9px;height:9px;border-radius:50%;background:var(--amber);}
   .platform-name{font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;letter-spacing:.03em;}
-
+ 
   .mini-stats{
     display:grid;grid-template-columns:repeat(4,1fr);
     gap:14px;margin-bottom:22px;
@@ -314,7 +315,7 @@
   }
   .mini-stat .v{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:19px;color:var(--text);direction:ltr;display:block;}
   .mini-stat .k{font-size:11.5px;color:var(--muted-dim);margin-top:5px;}
-
+ 
   .shot-row{
     display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
   }
@@ -326,7 +327,7 @@
     padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted-dim);
     border-top:1px solid var(--border);
   }
-
+ 
   /* ===== EXPERIENCE ===== */
   .timeline{border-top:1px solid var(--border-soft);}
   .tl-item{
@@ -347,7 +348,7 @@
     font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--muted);
     border:1px solid var(--border);padding:4px 9px;border-radius:14px;
   }
-
+ 
   /* ===== EDUCATION / CERTS ===== */
   .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:6px;overflow:hidden;}
   .edu-col{background:var(--panel);padding:30px 28px;}
@@ -364,7 +365,7 @@
     font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text);
     background:var(--panel-alt);border:1px solid var(--border);padding:8px 13px;border-radius:4px;
   }
-
+ 
   /* ===== ABOUT ===== */
   .about-wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:60px;align-items:start;}
   .about-wrap p{color:var(--muted);font-size:15.5px;line-height:1.9;margin-bottom:16px;}
@@ -384,7 +385,7 @@
   .about-side .row:last-child{border-bottom:none;}
   .about-side .row .k{color:var(--muted-dim);}
   .about-side .row .v{font-family:'JetBrains Mono',monospace;font-weight:600;color:var(--text);}
-
+ 
   /* ===== FOOTER / CONTACT ===== */
   .contact{
     position:relative;z-index:2;
@@ -404,16 +405,16 @@
     display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
     font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted-dim);
   }
-
+ 
   /* ===== reveal ===== */
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease, transform .7s ease;}
   .reveal.in{opacity:1;transform:none;}
-
+ 
   @media (prefers-reduced-motion: reduce){
     .ticker-track{animation:none;}
     .reveal{opacity:1;transform:none;transition:none;}
   }
-
+ 
   /* ===== RESPONSIVE ===== */
   @media (max-width:900px){
     .stats-grid{grid-template-columns:repeat(2,1fr);}
@@ -440,20 +441,20 @@
 </style>
 </head>
 <body>
-
+ 
 <div class="grid-bg"></div>
-
+ 
 <!-- TICKER -->
 <div class="ticker-wrap">
   <div class="ticker-track" id="tickerTrack"></div>
 </div>
-
+ 
 <!-- NAV -->
 <header class="nav">
   <div class="brand">AHMED<span>.</span>BEDWU</div>
   <a class="nav-cta" id="navWa" href="#" target="_blank" rel="noopener">WHATSAPP →</a>
 </header>
-
+ 
 <!-- HERO -->
 <section class="hero">
   <div class="eyebrow">AVAILABLE FOR WORK · GIZA, EGYPT</div>
@@ -465,7 +466,7 @@
     <a class="btn-primary" id="heroWa" href="#" target="_blank" rel="noopener">Message me on WhatsApp ↗</a>
     <a class="btn-ghost" href="#case-study">See the Jeddah Market results</a>
   </div>
-
+ 
   <div class="hero-frame reveal">
     <div class="hero-frame-photo">
       <img src="profile.jpg" alt="Ahmed Bedwu Seyad">
@@ -478,7 +479,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- STATS -->
 <section class="section" id="stats">
   <div class="sec-head reveal">
@@ -508,7 +509,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- SERVICES -->
 <section class="section" id="services">
   <div class="sec-head reveal">
@@ -538,14 +539,14 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- CASE STUDY -->
 <section class="section" id="case-study">
   <div class="sec-head reveal">
     <span class="sec-num">// 03</span>
     <span class="sec-title">Case <span class="g">study</span></span>
   </div>
-
+ 
   <div class="reveal">
     <div class="case-header">
       <div class="case-title">Jeddah Market
@@ -557,7 +558,7 @@
         <span class="badge">Shopify Analytics</span>
       </div>
     </div>
-
+ 
     <!-- Snapchat -->
     <div class="platform-block">
       <div class="platform-head">
@@ -581,7 +582,7 @@
         </div>
       </div>
     </div>
-
+ 
     <!-- Meta -->
     <div class="platform-block">
       <div class="platform-head">
@@ -605,7 +606,7 @@
         </div>
       </div>
     </div>
-
+ 
     <!-- Shopify -->
     <div class="platform-block">
       <div class="platform-head">
@@ -631,7 +632,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- EXPERIENCE -->
 <section class="section" id="experience">
   <div class="sec-head reveal">
@@ -668,7 +669,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- EDUCATION & CERTS -->
 <section class="section" id="education">
   <div class="sec-head reveal">
@@ -698,7 +699,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- ABOUT -->
 <section class="section" id="about">
   <div class="sec-head reveal">
@@ -724,7 +725,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- CONTACT -->
 <section class="contact">
   <h2 class="reveal">Ready to turn <span class="g">ad spend into profit?</span></h2>
@@ -733,13 +734,13 @@
     <a class="btn-primary" id="footWa" href="#" target="_blank" rel="noopener">Message on WhatsApp ↗</a>
     <a class="btn-ghost" href="mailto:a.bedwu22@gmail.com">a.bedwu22@gmail.com</a>
   </div>
-
+ 
   <div class="foot-meta">
     <span>© 2026 AHMED BEDWU SEYAD</span>
     <span>MEDIA BUYER · DIGITAL MARKETING SPECIALIST · GIZA, EGYPT</span>
   </div>
 </section>
-
+ 
 <script>
   // WhatsApp links
   const phone = "201122126217";
@@ -749,7 +750,7 @@
     const el = document.getElementById(id);
     if(el) el.href = waLink;
   });
-
+ 
   // Ticker content (duplicated for seamless loop)
   const items = [
     { k:"SNAP ROAS", v:"15.25x", d:"+25.62%", up:true },
@@ -772,7 +773,7 @@
     track.innerHTML = html;
   }
   renderTicker();
-
+ 
   // Reveal on scroll
   const observer = new IntersectionObserver((entries)=>{
     entries.forEach(e=>{
@@ -781,6 +782,7 @@
   }, { threshold:0.12 });
   document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script>
-
+ 
 </body>
 </html>
+ 
